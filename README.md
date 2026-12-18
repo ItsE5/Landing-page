@@ -1,1 +1,2 @@
 # Landing-page
+Logo image - Photo by <a href="https://unsplash.com/@adamkring?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Adam Kring</a> on <a href="https://unsplash.com/photos/blue-and-white-heart-illustration-j1RpMqas82o?utm_source=unsplash&amp;utm_medium=referral&amp;utm_content=creditCopyText">Unsplash</a>
